@@ -1,0 +1,13 @@
+torch>=2.2.0
+transformers>=4.46.0
+datasets>=2.20.0
+accelerate>=0.34.0
+peft>=0.11.0
+bitsandbytes>=0.43.0
+evaluate>=0.4.2
+scikit-learn>=1.4.0
+sentencepiece>=0.2.0
+tqdm>=4.67.0
+protobuf>=5.0.0
+safetensors>=0.4.3
+matplotlib>=3.8.0
